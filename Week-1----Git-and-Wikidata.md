@@ -1,6 +1,4 @@
-# SWE 573 Software Development Practice 
-
-## Week 1
+# Week 1 -  Git and Wikidata
 
 ### Git as a Version Management System
 
