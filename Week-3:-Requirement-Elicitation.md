@@ -2,7 +2,7 @@
 
 ### Questions
 
-* Which devices that platform will be operate?
+* Which devices that platform will be operate in?
 * Which operating systems that platform will be compatible?
 * Is there a preferred programming language?
 * Will this platform be only compatible with browser or also an application?
