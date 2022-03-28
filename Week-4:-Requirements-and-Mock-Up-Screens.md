@@ -2,6 +2,10 @@
 
 Requirements are determined for Co-Learning platform project and mock up screens are created.
 
+
+***
+
+
 ## Requirements
 
 * The platform will only compatible with web based browsers not mobile applications.
@@ -10,6 +14,7 @@ Requirements are determined for Co-Learning platform project and mock up screens
 * Audio content will be available on the platform.
 * Video content will be available on the platform.
 * Platform will requires membership.
+* Members can edit their profiles according to their point of interests.
 * Members will be required make contributions to the platform.
 * All members can reach all the contents according to their ranks/ contributions to the platform. 
 * Content download and upload will be available on the platform.
