@@ -2,6 +2,15 @@
 
 Requirements are determined for Co-Learning platform project and mock up screens are created.
 
+***
+
+Table 1. Schedule
+
+| Date        | Topic       | Duration (h)     |
+| :---        |    :----:   |          ---:    |
+|             | Title       |                  |
+|             | Text        |                  |
+|             | Text        |                  |
 
 ***
 
@@ -20,6 +29,9 @@ Requirements are determined for Co-Learning platform project and mock up screens
 * Content download and upload will be available on the platform.
 * The platform will be completely free.
 * A rank system will be in the platform.
+
+
+
 
 
 
