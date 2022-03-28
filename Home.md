@@ -7,3 +7,5 @@ Weekly progresses can be followed in this page.
 * Week 2: Basic web application creation.
 
 * Week 3: Requirements elicitation for co-learning platform project.
+
+* Week 4: Determining the requirements and preparing mock up screens for the co-learning platform project.
