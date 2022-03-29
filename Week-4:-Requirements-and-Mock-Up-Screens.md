@@ -8,8 +8,8 @@ Table 1. Schedule
 
 | Date        | Topic                    | Duration (h)  |
 | :---        |    :----:                |      ---:     |
-| 27.03.2022  | Determining Requirements |      2.0      |
-| 28.03.2022  | Creating Mock Up Screens |      3.0      |
+| 27.03.2022  | Determining Requirements |      1.5      |
+| 28.03.2022  | Creating Mock Up Screens |      2.5      |
 
 ***
 
@@ -34,6 +34,10 @@ Table 1. Schedule
 
 
 ## Mock Up
+
+### Sign Up Page:
+
+![Sign Up Mock Up](https://user-images.githubusercontent.com/101047031/160644614-71907eb4-dd82-4e28-b0b4-b87884a6324e.png)
 
 ### My Courses Page:
 
