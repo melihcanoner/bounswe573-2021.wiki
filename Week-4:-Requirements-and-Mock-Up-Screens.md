@@ -37,7 +37,7 @@ Table 1. Schedule
 
 ### Sign Up Page:
 
-![Sign Up Mock Up](https://user-images.githubusercontent.com/101047031/160644614-71907eb4-dd82-4e28-b0b4-b87884a6324e.png)
+![Sign Up Mock Up](https://user-images.githubusercontent.com/101047031/160645131-24be97d4-7a89-4bba-b152-85458eac7922.png)
 
 ### My Courses Page:
 
