@@ -18,8 +18,10 @@ Table 1. Schedule
 * The platform will only compatible with web based browsers not mobile applications.
 * Registrations and usage of platform will be completely free.
 * Users will register using e-mail address and password.
+* Users will be required to accept the terms in registration.
+* System shall allow users to add their occupation and institution during registration.
 * Users will be able to edit their profiles according to their point of interests.
-* Users will be required make contributions to the platform.
+* Users will be required to make contributions to the platform.
 * Users will have a rank according to feedback of other users and their contributions.
 * Users will be able to like/ dislike the content, make comment or give feedback to contents.
 * Users will be able to ask questions on the platform.
